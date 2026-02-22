@@ -37,7 +37,7 @@ Quick Access: Integrated buttons to view extracted images and open the destinati
 ### 📖 Wiki Navigation
 [Getting Started & Installation](https://www.google.com/search?q=./Installation&authuser=2)
 
-[PDF Extraction Guide](https://www.google.com/search?q=./PDF-Extract-Module&authuser=2)
+[PDF Extraction Guide](https://github.com/Periklis-GR/phaos-pdf-extractor/wiki/PDF-Extraction-Guide)
 
 [Mastering Smart Square Fit](https://github.com/Periklis-GR/phaos-pdf-extractor/wiki/Mastering-Smart-Square-Fit)
 
