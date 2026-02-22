@@ -41,7 +41,7 @@ Quick Access: Integrated buttons to view extracted images and open the destinati
 
 [Mastering Smart Square Fit](https://github.com/Periklis-GR/phaos-pdf-extractor/wiki/Mastering-Smart-Square-Fit)
 
-[Troubleshooting & Logs](https://www.google.com/search?q=./Logs&authuser=2)
+[Troubleshooting & Logs](https://github.com/Periklis-GR/phaos-pdf-extractor/wiki/Troubleshooting-&-Logs)
 
 ### Support
 If you want to see how these features are implemented in a commercial environment, visit [unboxer.gr](https://www.unboxer.gr/phaos-pro-trial/). For bugs or feature requests regarding this project, please open an Issue.
