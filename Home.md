@@ -39,7 +39,7 @@ Quick Access: Integrated buttons to view extracted images and open the destinati
 
 [PDF Extraction Guide](https://www.google.com/search?q=./PDF-Extract-Module&authuser=2)
 
-[[Mastering Smart Square Fit]]
+[Mastering Smart Square Fit](https://github.com/Periklis-GR/phaos-pdf-extractor/wiki/Mastering-Smart-Square-Fit)
 
 [Troubleshooting & Logs](https://www.google.com/search?q=./Logs&authuser=2)
 
