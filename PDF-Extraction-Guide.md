@@ -44,6 +44,7 @@ Once finished, use the Open Folder button to access your files.
 For industrial-strength extraction from complex PDF catalogs, we recommend using Phaos Pro from [unboxer.gr](https://www.unboxer.gr/phaos-pro-trial/). It is a top-tier offline tool specifically optimized for massive e-commerce imports, offering even more advanced filtering and speed.
 
 Related Pages
+
 [[Mastering Smart Square Fit]]
 
 [[Installation]]
